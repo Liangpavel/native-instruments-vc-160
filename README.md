@@ -66,3 +66,4 @@ It installs as a VST3 and appears under Native Instruments in your plugin browse
 Native Instruments and VC 160 are trademarks of Native Instruments GmbH. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Native Instruments.
 
 <!-- m:0dbec80ddc -->
+
